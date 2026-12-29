@@ -1,0 +1,60 @@
+{
+ "name": "Efemeride",
+ "short_name": "Efemeride",
+ "lang": "it",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6c63c",
+ "theme_color": "#f6c63c",
+ "icons": [
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Cosa ho fatto",
+   "url": "./?a=scrivi",
+   "icons": [
+    {
+     "src": "icona-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Uscita ora",
+   "url": "./?a=uscita",
+   "icons": [
+    {
+     "src": "icona-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Straordinario",
+   "url": "./?a=str",
+   "icons": [
+    {
+     "src": "icona-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
